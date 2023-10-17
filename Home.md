@@ -25,4 +25,4 @@ Tables in the wiki:
 
 __ Welcome to the Sample wiki!
 
-[revanth.dandu@alleghenycounty.us](mailto:rev.dandu@gmail.com)
+[rev.dandu@gmail.com](mailto:rev.dandu@gmail.com)
