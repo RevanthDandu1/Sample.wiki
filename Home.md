@@ -2,8 +2,6 @@
 
 Sample Text for Heading 1.
 
-
-
 ## Heading 2
 | col1 | col2| col3 |
 ---| --- | ---
@@ -23,4 +21,8 @@ Tables in the wiki:
 
 ### Heading 3
 
+
+
 __ Welcome to the Sample wiki!
+
+[revanth.dandu@alleghenycounty.us](mailto:revanth.dandu@alleghenycounty.us)
